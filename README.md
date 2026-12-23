@@ -10,10 +10,10 @@ Security researcher and systems engineer working across web infrastructure, deve
 
 #### Selected repositories
 
+- [`pathseam`](https://github.com/VerssX/pathseam) — Zero-dependency static security analyzer and SARIF GitHub Action for cross-OS path canonicalization mismatches, `ZipSlip`/`TarSlip`, sibling-prefix bypasses, and Client-Side Path Traversal (`CSPT`).
 - [`github-core-clone-01`](https://github.com/VerssX/github-core-clone-01) — In-memory Git forge implementing HTTP/2 transport alongside Git Smart-HTTP `upload-pack` v2 and `receive-pack` v0.
 - [`free-model-aggregator-01`](https://github.com/VerssX/free-model-aggregator-01) — Deterministic model request router built on a min-cost max-flow dual-simplex solver (`McmfFlowRouter`).
 - [`tiny-chess-01`](https://github.com/VerssX/tiny-chess-01) — 4 KB Python chess engine using Principal Variation Search (PVS) and bit-packed PeSTO evaluation tables.
-- [`polymarket-faa-attribution-02`](https://github.com/VerssX/polymarket-faa-attribution-02) — Zero-dependency Python 3.13 quantile forecaster for event attribution time series.
 
 #### Disclosure
 
