@@ -1,16 +1,20 @@
-## Hi there 👋
+### VerssX
 
-<!--
-**VerssX/VerssX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher and systems engineer working across web infrastructure, developer tooling, and on-chain protocols.
 
-Here are some ideas to get you started:
+#### Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Application & CLI security** — path canonicalization across OS boundaries, archive/file-transfer traversal, reverse-proxy framing differentials, and multi-tenant authorization boundaries.
+- **Protocol & smart contract auditing** — state-transition invariants and local fork verification across EVM (Solidity/Foundry) and Solana (Rust/LiteSVM).
+- **Systems & deterministic algorithms** — low-latency network protocols (HTTP/2, Git Smart-HTTP), min-cost max-flow routing solvers, and compact search engines in TypeScript, Go, Rust, and Python.
+
+#### Selected repositories
+
+- [`github-core-clone-01`](https://github.com/VerssX/github-core-clone-01) — In-memory Git forge implementing HTTP/2 transport alongside Git Smart-HTTP `upload-pack` v2 and `receive-pack` v0.
+- [`free-model-aggregator-01`](https://github.com/VerssX/free-model-aggregator-01) — Deterministic model request router built on a min-cost max-flow dual-simplex solver (`McmfFlowRouter`).
+- [`tiny-chess-01`](https://github.com/VerssX/tiny-chess-01) — 4 KB Python chess engine using Principal Variation Search (PVS) and bit-packed PeSTO evaluation tables.
+- [`polymarket-faa-attribution-02`](https://github.com/VerssX/polymarket-faa-attribution-02) — Zero-dependency Python 3.13 quantile forecaster for event attribution time series.
+
+#### Disclosure
+
+Security reports follow coordinated vulnerability disclosure under each program's published scope and policy.
